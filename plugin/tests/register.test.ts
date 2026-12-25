@@ -53,8 +53,8 @@ test('/one-theme lists, switches and refuses unknown rooms', async ($, on) => {
   engine(on, { rooms: { ana: {} } })
   await start($)
   expect((await $.command.run(typed('rooms'))).text).toMatch(/onega.*ana/)
-  expect((await $.command.run(typed('ana'))).text).toMatch(/ana puesta/)
-  expect((await $.command.run(typed('nadie'))).text).toMatch(/No hay ninguna habitación "nadie"/)
+  expect((await $.command.run(typed('ana'))).text).toMatch(/ana is on/)
+  expect((await $.command.run(typed('nobody'))).text).toMatch(/There is no room "nobody"/)
 })
 
 test('the tool saves a room, shows it, lists it and deletes it', async ($, on) => {
@@ -65,7 +65,7 @@ test('the tool saves a room, shows it, lists it and deletes it', async ($, on) =
   expect(scenes.at(-1)).toMatch(/^onetheme-ana-/)
   const shown = await $.tool.call({ tool: TOOL, action: 'show', name: 'ana' })
   expect(said(shown)).toMatch(/"lamp":"retro"/)
-  expect(said(await $.tool.call({ tool: TOOL, action: 'list' }))).toMatch(/ana \(puesta\)/)
+  expect(said(await $.tool.call({ tool: TOOL, action: 'list' }))).toMatch(/ana \(on\)/)
   expect(said(await $.tool.call({ tool: TOOL, action: 'delete', name: 'ana' }))).toMatch(/deleted/)
   expect(scenes.at(-1)).toMatch(/^onetheme-onega-/)
 })

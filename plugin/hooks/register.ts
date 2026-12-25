@@ -8,7 +8,7 @@
 // The scene is a room around the conversation: a lamp, a painting and a
 // shelf on the left; a sign, a window and Clawd typing at his desk under an
 // arc lamp on the right. It comes as rooms: `onega`, the one it ships with,
-// and any a person makes by answering the /one-theme:personalizar skill's
+// and any a person makes by answering the /one-theme:customize skill's
 // questions, kept with `$.store` on their machine. One room is shown at a
 // time; /one-theme <room> switches.
 import type { EngineInterface, Register, ThemeSetArgs } from 'claude-code'
@@ -83,15 +83,15 @@ async function setTheme($: EngineInterface) {
 async function listRooms($: EngineInterface) {
   const [active] = await activeRoom($)
   const names = [...Object.keys(BUILT_IN), ...Object.keys(await ownRooms($))]
-  return names.map(n => (n === active ? `${n} (puesta)` : n)).join(', ')
+  return names.map(n => (n === active ? `${n} (on)` : n)).join(', ')
 }
 
-// The tool the personalizar skill saves rooms with.
+// The tool the customize skill saves rooms with.
 const TOOL = 'room'
 const TOOL_SPEC = {
   name: TOOL,
   description:
-    'Saves, shows, switches or deletes a room of the one-theme backdrop. Use it at the end of the /one-theme:personalizar skill, which says what a room holds. ' +
+    'Saves, shows, switches or deletes a room of the one-theme backdrop. Use it at the end of the /one-theme:customize skill, which says what a room holds. ' +
     'action "save" keeps `room` under `name` and shows it; "use" shows the room `name`; "show" returns the room `name` as saved; "list" names the rooms; "delete" removes the room `name`. ' +
     'The built-in room "onega" cannot be changed or deleted. A room that fails the checks is refused with the list of what to fix.',
   inputSchema: {
@@ -111,7 +111,7 @@ const TOOL_SPEC = {
 export const register: Register = on => {
   // Neither a reload of this mod nor --resume keeps a theme, so set it here.
   on('session.start', async ($, e, next) => {
-    await $.command.register({ name: 'one-theme', description: 'Tema one-theme: /one-theme off | on | rooms | <habitación>' })
+    await $.command.register({ name: 'one-theme', description: 'The one-theme room: /one-theme off | on | rooms | <room>' })
     await $.tool.register(TOOL_SPEC)
     const unpainted = problems.find(line => line.startsWith("Desktop won't paint"))
     if (unpainted !== undefined) $.ui.toast(`one-theme: ${unpainted}`)
@@ -124,21 +124,21 @@ export const register: Register = on => {
     if (arg === 'off') {
       await $.store.set('off', true)
       await $.theme.clear()
-      return { text: 'Tema desactivado: la app vuelve a su aspecto. /one-theme on lo trae de vuelta.' }
+      return { text: 'Theme off: the app has its own look again. /one-theme on brings it back.' }
     }
     if (arg === 'on' || arg === '') {
       await $.store.delete('off')
       await setTheme($)
-      return { text: `Tema activado. Habitación: ${(await activeRoom($))[0]}.` }
+      return { text: `Theme on. Room: ${(await activeRoom($))[0]}.` }
     }
-    if (arg === 'rooms' || arg === 'habitaciones') return { text: `Habitaciones: ${await listRooms($)}. Crea la tuya con /one-theme:personalizar.` }
+    if (arg === 'rooms') return { text: `Rooms: ${await listRooms($)}. Make your own with /one-theme:customize.` }
     if (BUILT_IN[arg] || (await ownRooms($))[arg]) {
       await $.store.set('active', arg)
       await $.store.delete('off')
       await setTheme($)
-      return { text: `Habitación ${arg} puesta.` }
+      return { text: `Room ${arg} is on.` }
     }
-    return { text: `No hay ninguna habitación "${arg}". Habitaciones: ${await listRooms($)}. Prueba /one-theme off, /one-theme on o /one-theme <habitación>.` }
+    return { text: `There is no room "${arg}". Rooms: ${await listRooms($)}. Try /one-theme off, /one-theme on or /one-theme <room>.` }
   })
 
   on('tool.call', { tool: `mcp__one-theme__${TOOL}` }, async ($, e) => {

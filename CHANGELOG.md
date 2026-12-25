@@ -2,6 +2,11 @@
 
 All notable changes to one-theme. Versions follow [Semantic Versioning](https://semver.org/); the version is the one in `plugin/.claude-plugin/plugin.json`. Installs follow `main`.
 
+## 1.1.0 — 2026-12-25
+
+- Everything is in English: the guide, the command answers and the plugin description.
+- `/one-theme:personalizar` is now `/one-theme:customize`. `/one-theme habitaciones` is gone: use `/one-theme rooms`. Saved rooms are not touched.
+
 ## 1.0.0 — 2026-11-15
 
 First release.

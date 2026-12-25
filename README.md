@@ -1,80 +1,80 @@
 # one-theme
 
-Tema animado para la pestaña Code de la app de escritorio de Claude (y la app móvil). Dibuja una habitación alrededor de la conversación, impresa en semitono de puntos, con paleta sepia en modo oscuro y crema en modo claro. El centro queda vacío para el chat. Cada lado se escala para no invadirlo nunca.
+An animated theme for the Code tab of the Claude desktop app (and the mobile app). It draws a room around the conversation, printed in halftone dots: sepia in dark mode, cream in light mode. The middle stays empty for the chat. Each side scales so that it never covers it.
 
-El tema trae la habitación **onega** y te deja crear las tuyas respondiendo a unas preguntas. Puedes tener varias y cambiar de una a otra.
+The theme comes with the room **onega** and lets you make your own by answering a few questions. You can keep several and switch between them.
 
-![La habitación onega en modo oscuro](assets/preview-dark.png)
+![The onega room in dark mode](assets/preview-dark.png)
 
-![La habitación onega en modo claro](assets/preview-light.png)
+![The onega room in light mode](assets/preview-light.png)
 
-## Instalar
+## Install
 
-Desde una sesión de Claude Code:
+From a Claude Code session:
 
 ```
 /plugin install one-theme --marketplace SoyDonOnega/one-theme-claude
 ```
 
-Desde una terminal:
+From a terminal:
 
 ```bash
 claude plugin install one-theme --marketplace SoyDonOnega/one-theme-claude
 ```
 
-Cierra la app del todo (Cmd+Q), vuelve a abrirla y empieza una sesión nueva en Code. El tema se pone solo en cada sesión.
+Quit the app completely (Cmd+Q), open it again and start a new session in Code. The theme turns itself on in every session.
 
-## Tu habitación
+## Your room
 
-Ejecuta `/one-theme:personalizar`. Claude te hace dieciséis preguntas, dibuja cada respuesta en el estilo de la habitación y la guarda en tu ordenador:
+Run `/one-theme:customize`. Claude asks you sixteen questions, draws each answer in the style of the room and saves it on your computer:
 
-| Pieza | Pregunta |
+| Piece | Question |
 | --- | --- |
-| Lámpara | ¿Qué lámpara te gusta? Papel, retro, de diseño, araña o Tiffany |
-| Cuadro | ¿Cuál es tu cuadro favorito? |
-| Ventana | ¿Qué tiempo te gusta? Lluvia, sol, nieve, noche estrellada o atardecer |
-| Cartel | Dime un lema (una o dos líneas cortas). La forma del cartel hace referencia a la frase, como el pez de KEEP SWIMMING |
-| Estantería, arriba | ¿De dónde eres? · ¿Un viaje que te marcó? · ¿Un objeto que te defina? |
-| Estantería, 2.ª | ¿Qué coleccionas? · ¿Qué música escuchas? · ¿Qué deporte sigues? |
-| Estantería, 3.ª | ¿Serie o personaje favorito? · ¿Cómo desconectas en casa? · ¿Cuál es tu bebida favorita? |
-| Estantería, abajo | ¿Un recuerdo con alguien? · ¿Qué te gusta leer? · ¿Tu comida favorita? |
+| Lamp | Which lamp do you like? Paper, retro, design, chandelier or Tiffany |
+| Painting | What is your favourite painting? |
+| Window | What weather do you like? Rain, sun, snow, a starry night or a sunset |
+| Sign | Tell me a motto (one or two short lines). The shape of the sign refers to it, like the fish of KEEP SWIMMING |
+| Shelf, top | Where are you from? · A trip that marked you? · An object that defines you? |
+| Shelf, 2nd | What do you collect? · What music do you listen to? · Which sport do you follow? |
+| Shelf, 3rd | Favourite series or character? · How do you unwind at home? · What is your favourite drink? |
+| Shelf, bottom | A memory with someone? · What do you like to read? · Your favourite food? |
 
-Clawd en el escritorio y la lámpara de arco son siempre los mismos. Si te saltas una pregunta, esa pieza queda como en la habitación onega.
+Clawd at the desk and the arc lamp are always the same. If you skip a question, that piece stays as it is in the onega room.
 
-## Comandos
+## Commands
 
-| Comando | Qué hace |
+| Command | What it does |
 | --- | --- |
-| `/one-theme:personalizar` | Crea una habitación nueva (o rehace una existente) respondiendo a las preguntas |
-| `/one-theme <habitación>` | Pone esa habitación, por ejemplo `/one-theme onega` |
-| `/one-theme rooms` | Lista tus habitaciones |
-| `/one-theme off` | Quita el tema (sigue quitado en sesiones siguientes) |
-| `/one-theme on` | Lo vuelve a poner |
+| `/one-theme:customize` | Makes a new room (or redoes one you have) from your answers |
+| `/one-theme <room>` | Shows that room, for example `/one-theme onega` |
+| `/one-theme rooms` | Lists your rooms |
+| `/one-theme off` | Hides the theme (it stays hidden in later sessions) |
+| `/one-theme on` | Brings it back |
 
-Usa un solo tema a la vez.
+Use only one theme at a time.
 
-## La habitación onega
+## The onega room
 
-- **Lámpara de papel** colgando del techo, sobre un **cuadro** de un caballero de espaldas en un risco mirando un mar de nubes que se mueve.
-- **Estantería** de dos escaleras metálicas con cuatro baldas:
-  - Arriba: una figura de Sargadelos de la serie Entroido, un libro abierto en un atril que pasa hojas con estampas japonesas en píxeles, y un Hoptimist que rebota.
-  - Segunda: Smiskis, vinilos y un coche de Fórmula 1 de juguete.
-  - Tercera: un peluche de Eric Cartman, un tocadiscos y una cafetera superautomática.
-  - Abajo: una tira de fotomatón en un marco rojo, libros y un bol de ramen humeante.
-- **Cartel de neón "KEEP SWIMMING"** y una **ventana con lluvia de noche**.
-- **Clawd** en el escritorio bajo una lámpara de arco tipo West Wing.
+- **Paper lamp** hanging from the ceiling, over a **painting** of a knight seen from behind on a crag, looking at a moving sea of clouds.
+- **Shelves** on two metal ladders, with four boards:
+  - Top: a Sargadelos figure from the Entroido series, an open book on a lectern that turns through Japanese prints in pixels and a Hoptimist that bounces.
+  - Second: Smiskis, vinyl records and a toy Formula 1 car.
+  - Third: an Eric Cartman plush, a turntable and an espresso machine.
+  - Bottom: a photo-booth strip in a red frame, books and a steaming bowl of ramen.
+- **"KEEP SWIMMING" neon sign** and a **window with night rain**.
+- **Clawd** at the desk under a West Wing style arc lamp.
 
-## Desarrollo
+## Development
 
-| Qué | Dónde | Cómo se comprueba |
+| What | Where | How to check it |
 | --- | --- | --- |
-| El plugin (lo único que se instala) | `plugin/` | `claude plugin validate plugin` |
-| Tests de las habitaciones y de los hooks | `plugin/tests/` | `claude plugin test plugin` |
-| Comparación visual con imágenes de referencia | `dev/visual.spec.ts`, `dev/baselines/` | `cd dev && npm install && npm run visual` |
-| Vistas previas del README y el icono | `dev/previews.spec.ts` | `npm run previews` |
+| The plugin (the only part that is installed) | `plugin/` | `claude plugin validate plugin` |
+| Tests of the rooms and the hooks | `plugin/tests/` | `claude plugin test plugin` |
+| Visual comparison with reference images | `dev/visual.spec.ts`, `dev/baselines/` | `cd dev && npm install && npm run visual` |
+| Previews for the README and the icon | `dev/previews.spec.ts` | `npm run previews` |
 
-Las imágenes de referencia se generan en un Mac con Chrome y dependen de esa máquina. Si cambias la escena a propósito, regenéralas con `npm run visual:update`. Los cambios de cada versión están en [CHANGELOG.md](CHANGELOG.md).
+The reference images are made on a Mac with Chrome and depend on that machine. If you change the scene on purpose, make them again with `npm run visual:update`. The changes in each version are in [CHANGELOG.md](CHANGELOG.md).
 
-## Créditos
+## Credits
 
-Basado en [rainy-window](https://github.com/ishuagrawal/claude-code-themes) de Ishu Agrawal, con licencia MIT (ver LICENSE). Marcas y personajes que aparecen en la habitación onega (Sargadelos, Hoptimist, Smiski, South Park) pertenecen a sus dueños; aquí solo se dibujan en homenaje.
+Based on [rainy-window](https://github.com/ishuagrawal/claude-code-themes) by Ishu Agrawal, under the MIT license (see LICENSE). The brands and characters in the onega room (Sargadelos, Hoptimist, Smiski, South Park) belong to their owners. They are drawn here only as a tribute.

@@ -1,7 +1,7 @@
 {
   "name": "one-theme",
-  "version": "1.0.0",
-  "description": "Tema animado para la app de escritorio de Claude: una habitación alrededor de la conversación, en semitono de puntos y paleta sepia. Trae la habitación onega y deja crear las tuyas respondiendo a unas preguntas (/one-theme:personalizar). Basado en rainy-window de Ishu Agrawal (MIT).",
+  "version": "1.1.0",
+  "description": "Animated theme for the Claude desktop app: a room around the conversation, in halftone dots and a sepia palette. It comes with the room onega and lets you make your own by answering a few questions (/one-theme:customize). Based on rainy-window by Ishu Agrawal (MIT).",
   "author": {
     "name": "SoyDonOnega",
     "url": "https://github.com/SoyDonOnega"

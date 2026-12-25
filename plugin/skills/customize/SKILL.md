@@ -1,6 +1,6 @@
 ---
-name: personalizar
-description: Builds the person's own room for the one-theme backdrop by asking sixteen questions (lamp, favourite painting, weather, motto, and one question for each of the twelve shelf slots), drawing each answer as a small piece in the room's style, and saving it with the mcp__one-theme__room tool. Use when the person runs /one-theme:personalizar or asks to personalise, change or create a room of the one-theme theme.
+name: customize
+description: Builds the person's own room for the one-theme backdrop by asking sixteen questions (lamp, favourite painting, weather, motto, and one question for each of the twelve shelf slots), drawing each answer as a small piece in the room's style, and saving it with the mcp__one-theme__room tool. Use when the person runs /one-theme:customize or asks to personalise, change or create a room of the one-theme theme.
 license: MIT
 disable-model-invocation: true
 ---
@@ -34,7 +34,7 @@ Ask in the person's language, one at a time, and wait for each answer. Keep each
 
 Then ask what the room is called. Suggest the person's first name, in lowercase. The name `onega` is taken.
 
-For the sign, choose a plate shape that refers to the motto. In the `onega` room, KEEP SWIMMING hangs on a fish, after Dory in Finding Nemo. "Carpe diem" could hang on a clock, "Sigue tu estrella" on a star, "Home sweet home" on a little house. Tell the person what shape you chose.
+For the sign, choose a plate shape that refers to the motto. In the `onega` room, KEEP SWIMMING hangs on a fish, after Dory in Finding Nemo. "Carpe diem" could hang on a clock, "Follow your star" on a star, "Home sweet home" on a little house. Tell the person what shape you chose.
 
 For each shelf answer, choose one object that stands for it. Examples from the `onega` room: from Galicia, a Sargadelos figure; a trip to Japan, an open book with Japanese prints; Formula 1, a toy F1 car; coffee, an espresso machine. Tell the person which object you chose for each answer before you save.
 
